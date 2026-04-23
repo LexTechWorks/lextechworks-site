@@ -1,0 +1,18 @@
+# Python
+__pycache__
+*.egg-info
+*.swp
+.pytest_cache
+.venv
+
+# CDK
+.cdk.staging
+cdk.out
+
+# Node
+package-lock.json
+node_modules
+
+# OS
+.DS_Store
+Thumbs.db
